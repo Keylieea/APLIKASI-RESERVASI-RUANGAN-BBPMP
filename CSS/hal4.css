@@ -1,0 +1,226 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 120px;
+}
+
+.group1 a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.group1 a:hover {
+  color: #007bff;
+}
+
+.group2 {
+  display: flex;
+  align-items: center;
+}
+
+.btn1, .btn2 {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.txtbtn1, .txtbtn2 {
+  font-weight: 600;
+  color: #007bff;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+.txtbtn2 {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.txtbtn2:hover {
+  background-color: #0056b3;
+}
+
+.txtbtn1:hover {
+  text-decoration: underline;
+}
+
+.btn3 {
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    top: 150px;
+    right: 100px;
+}
+
+.btn3:hover {
+    background-color: #128C7E;
+}
+
+.txtbnt3 {
+    font-size: 12px;
+}
+
+.txt5 {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #999;
+}
+
+.bg1 {
+    background: rgb(237, 233, 233);
+    width: 100%;
+}
+.bg2 {
+    background: #0090d4;;
+    position: relative;
+    left: 63px;
+    width: 90%;
+    height: 160px;
+    justify-items: center;
+}
+.bg3 {
+    background: #fffafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    height: 1100px;
+    margin: auto;
+}
+
+.bg4 {
+    background: #ffffff;
+    width: 80%;
+    height: 90%; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    border-radius: 20px;
+}
+
+.textj1 {
+    font-size: 35px;
+    color: white;
+    position: relative;
+    top: 35px;
+}
+.textj2 {
+    color: white;
+    position: relative;
+    left: 220px;
+    top: 40px;
+}
+.textj3 {
+    color: #0056b3;
+    position: relative;
+    left: 20px;
+    top: 40px;
+}
+.textj4 {
+    position: relative;
+    left: 20px;
+    top: 60px;
+}
+.textj5 {
+    color: #0056b3;
+    position: relative;
+    left: 20px;
+    top: 90px;
+
+}
+.textj6 {
+    position: relative;
+    left: 25px;
+    top: 110px;
+}
+.textj7 {
+    position: relative;
+    left:-111px;
+    top: 150px;
+}
+.textj8 {
+    position: relative;
+    left:-376px;
+    top: 190px;
+}
+.textj9 {
+    position: relative;
+    left:-610px;
+    top: 230px;
+}
+.map {
+    position: relative;
+    top:240px;
+    left: 30px;
+}
+.profile-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .profile-card {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 45px;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            padding: 15px;
+            z-index: 1000;
+            border-radius: 8px;
+        }
+
+        .profile-card p {
+            margin: 5px 0;
+            color: #333;
+        }
+
+        .logout-btn {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        .logout-btn:hover {
+            background-color: #c0392b;
+        }

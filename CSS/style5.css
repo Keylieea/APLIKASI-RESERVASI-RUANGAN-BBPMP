@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Dinamis Berdasarkan Gambar</title>
+  <style>
+    .product-img {
+      width: 150px;
+      cursor: pointer;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Klik Gambar Produk</h2>
+
+<!-- Gambar Produk -->
+<img src="produk1.jpg" class="product-img" 
+     data-nama="Produk 1" data-harga="150000" data-deskripsi="Deskripsi produk 1">
+
+<img src="produk2.jpg" class="product-img" 
+     data-nama="Produk 2" data-harga="200000" data-deskripsi="Deskripsi produk 2">
+
+<!-- Form Pemesanan -->
+<h3>Form Pemesanan</h3>
+<form id="form-pesan">
+  <label>Nama Produk:</label><br>
+  <input type="text" id="nama" name="nama" readonly><br><br>
+
+  <label>Harga:</label><br>
+  <input type="text" id="harga" name="harga" readonly><br><br>
+
+  <label>Deskripsi:</label><br>
+  <textarea id="deskripsi" name="deskripsi" readonly></textarea><br><br>
+
+  <button type="submit">Pesan Sekarang</button>
+</form>
+
+<script>
+  // Ambil semua gambar
+  const gambarProduk = document.querySelectorAll('.product-img');
+
+  gambarProduk.forEach(img => {
+    img.addEventListener('click', function() {
+      // Ambil data dari atribut data-*
+      const nama = this.getAttribute('data-nama');
+      const harga = this.getAttribute('data-harga');
+      const deskripsi = this.getAttribute('data-deskripsi');
+
+      // Isi form
+      document.getElementById('nama').value = nama;
+      document.getElementById('harga').value = harga;
+      document.getElementById('deskripsi').value = deskripsi;
+    });
+  });
+</script>
+
+</body>
+</html>

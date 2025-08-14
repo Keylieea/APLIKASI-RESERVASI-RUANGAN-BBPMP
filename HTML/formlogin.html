@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>E-sapras BBPMP Jabar - Login Form</title>
+  <link rel="icon" href="../ASSET/logoicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .decor {
+      position: absolute;
+      width: 45px;
+      height: 300px;
+      border-radius: 30px;
+      transform: rotate(45deg);
+      opacity: 0;
+      animation: floatIn 1.6s ease-out forwards;
+    }
+
+    .biru-kiri {
+      background-color: #0098e5;
+      bottom: 85px;
+      left: 60px;
+      animation-delay: 0.2s;
+      width: 100px;
+      position: absolute;
+      height: 400px;
+    }
+
+    .hitam-kiri {
+      background-color: #000;
+      bottom: -60px;
+      width: 100px;
+      left: 70px;
+      animation-delay: 0.4s;
+      position: absolute;
+      height: 400px;
+    }
+
+    .hitam-kanan {
+      background-color: #000;
+      top: -200px;
+      right: 240px;
+      height: 400px;
+      width: 100px;
+      animation-delay: 0.6s;
+      position: absolute;
+      left: 1095px;
+    }
+
+    .biru-kanan {
+      background-color: #0098e5;
+      top: -260px;
+      right: -5px;
+      width: 100px;
+      height: 650px;
+      animation-delay: 0.8s;
+    }
+
+    @keyframes floatIn {
+      0% {
+        transform: translateY(60px) scale(0.8) rotate(45deg);
+        opacity: 0;
+        filter: blur(4px);
+      }
+
+      50% {
+        opacity: 0.7;
+        transform: translateY(-10px) scale(1.02) rotate(45deg);
+        filter: blur(1px);
+      }
+
+      100% {
+        transform: translateY(0) scale(1) rotate(45deg);
+        opacity: 1;
+        filter: blur(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .container {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      z-index: 1;
+    }
+
+    .login {
+      background: #ffffff;
+      padding: 2rem;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      transition: all 0.3s ease;
+      animation: fadeInUp 1s ease-out forwards;
+      opacity: 0;
+    }
+
+    .logo {
+      width: 130px;
+      margin-bottom: 20px;
+    }
+
+    .judul {
+      font-size: 25px;
+      margin-bottom: 20px;
+    }
+
+    form input {
+      width: 100%;
+      padding: 12px 15px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 25px;
+      transition: 0.2s ease;
+    }
+
+    form input:focus {
+      border-color: #007bdb;
+      outline: none;
+      box-shadow: 0 0 5px rgba(0, 123, 219, 0.3);
+    }
+
+    .input-icon {
+      position: relative;
+    }
+
+    .input-icon i {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #aaa;
+    }
+
+    .input-icon input {
+      padding-left: 40px;
+    }
+
+    button {
+      width: 100%;
+      background: #0098e5;
+      color: #fff;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button i {
+      margin-right: 8px;
+    }
+
+    button:hover {
+      background: #007ac2;
+    }
+
+    .daftar {
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+
+    .daftar a {
+      color: black;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .daftar a:hover {
+      text-decoration: underline;
+    }
+
+    .text_kembali {
+      bottom: 275px;
+      position: relative;
+      left: 178px;
+      text-decoration: none;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="decor biru-kiri"></div>
+  <div class="decor hitam-kiri"></div>
+  <div class="decor hitam-kanan"></div>
+  <div class="decor biru-kanan"></div>
+
+  <div class="container">
+    <div class="login">
+      <img src="../ASSET/logo bbpmp baru.png" alt="Logo BBPMP Jabar" class="logo" />
+
+      <form method="post" action="../PHP/proses_login.php">
+        <div class="input-icon">
+          <i class="fas fa-user"></i>
+          <input type="text" name="username" placeholder="Username" required>
+        </div>
+
+        <div class="input-icon">
+          <i class="fas fa-lock"></i>
+          <input type="password" name="password" placeholder="Password" required>
+        </div>
+
+        <button type="submit">
+          <i class="fas fa-sign-in-alt"></i> MASUK
+        </button>
+        <div class="kembali">
+          <a href="../PHP/index.php" onclick="return konfirmasiHapus()" class="text_kembali">X</a>
+        </div>
+      </form>
+
+      <p class="daftar">Belum Punya Akun?
+        <a href="../HTML/formdaftar.html">Daftar</a>
+      </p>
+    </div>
+  </div>
+  <script>
+    function konfirmasiHapus() {
+      return confirm("Apakah yakin Anda ingin membatalkan?");
+    }
+  </script>
+</body>
+
+</html>

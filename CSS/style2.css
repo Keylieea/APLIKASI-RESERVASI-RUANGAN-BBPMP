@@ -1,0 +1,404 @@
+body {
+      overflow-x: hidden;
+    }
+
+    .group1 a {
+      margin: 0 15px;
+    }
+
+    .imgberanda {
+      width: 900px;
+      height: 400px;
+      position: absolute;
+      left: 5px;
+    }
+
+
+    .img1 {
+      width: 300px;
+      height: 200px;
+      border-radius: 5px;
+    }
+
+    .txtimg1 {
+      position: relative;
+      font-size: 25px;
+      font-weight: bold;
+      color: black;
+      top: 25px;
+      margin-left: 10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .txtimgII {
+      font-size: 15px;
+      color: blue;
+      position: relative;
+      top: 15px;
+      left: 10px;
+    }
+
+    .txtimgIII {
+      font-size: 15px;
+      color: black;
+      position: relative;
+      top: 40px;
+      left: 10px;
+    }
+
+    .txtimgIIII {
+      font-size: 15px;
+      color: black;
+      position: relative;
+      top: 30px;
+      left: 10px;
+    }
+
+    .bg1 {
+      background: #ffffffff;
+      height: 400px;
+      margin-top: 10px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      border-radius: 5px;
+      width: 300px;
+      left: 5px;
+      position: relative;
+    }
+
+    .bg2 {
+      background: #ffffffff;
+      height: 400px;
+      margin-top: 10px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      border-radius: 5px;
+      width: 300px;
+      left: 5px;
+      position: relative;
+    }
+
+    .txtimg2 {
+      position: relative;
+      font-size: 25px;
+      font-weight: bold;
+      color: black;
+      top: 25px;
+      margin-left: 10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .txtimg222 {
+      font-size: 15px;
+      color: black;
+      position: relative;
+      top: 40px;
+      left: 10px;
+    }
+
+    .bg3 {
+      background: #ffffffff;
+      height: 400px;
+      margin-top: 10px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      border-radius: 5px;
+      width: 300px;
+      left: 5px;
+      position: relative;
+    }
+
+    .txtimg3 {
+      position: relative;
+      font-size: 25px;
+      font-weight: bold;
+      color: black;
+      top: 25px;
+      margin-left: 10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .txtimg33 {
+      font-size: 15px;
+      color: black;
+      position: relative;
+      top: 40px;
+      left: 10px;
+    }
+
+    .bg4 {
+      background: #ffffffff;
+      height: 400px;
+      margin-top: 10px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      border-radius: 5px;
+      width: 300px;
+      left: 5px;
+      position: relative;
+    }
+
+    .txtimg4 {
+      position: relative;
+      font-size: 25px;
+      font-weight: bold;
+      color: black;
+      top: 25px;
+      margin-left: 10px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .txtimg444 {
+      font-size: 15px;
+      color: black;
+      position: relative;
+      top: 40px;
+      left: 10px;
+    }
+
+    .txtimg4444 {
+      font-size: 15px;
+      color: black;
+      position: relative;
+      top: 50px;
+      left: 10px;
+    }
+
+    .header-container {
+      width: 100%;
+      height: 450px;
+      overflow: hidden;
+      position: relative;
+      margin-top: 20px;
+    }
+
+    .header-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 5px;
+    }
+
+    .bg1,
+    .bg2,
+    .bg3,
+    .bg4 {
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .bg1:hover,
+    .bg2:hover,
+    .bg3:hover,
+    .bg4:hover {
+      transform: scale(1.02);
+      box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    footer {
+      position: relative;
+      background-color: #2c3e50;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin-top: 30px;
+    }
+
+    .foottxt p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+
+    .txtbawah1 {
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .qna-wrapper {
+      display: flex;
+      flex-direction: column;
+      max-width: 700px;
+      margin: auto;
+      position: relative;
+    }
+
+    .qna-column {
+      width: 100%;
+    }
+
+
+    .qna-item {
+      border-bottom: 1px solid #ccc;
+    }
+
+    .qna-question {
+      cursor: pointer;
+      padding: 15px 10px;
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .qna-answer {
+      padding: 0 10px 15px 10px;
+      display: none;
+      color: #333;
+    }
+
+    .arrow {
+      transition: transform 0.3s ease;
+    }
+
+    .qna-question.active .arrow {
+      transform: rotate(180deg);
+    }
+
+    .qna-answer.show {
+      display: block;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+      border-radius: 5px;
+    }
+
+    .slide.active {
+      opacity: 1;
+      z-index: 1;
+    }
+
+    .custom-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 40px 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .item {
+      background-color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      position: relative;
+      height: 250px;
+    }
+
+    .item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .item h4 {
+      position: absolute;
+      bottom: 15px;
+      left: 15px;
+      font-size: 16px;
+      color: #333;
+      background-color: rgba(255, 255, 255, 0.7);
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .item1 {
+      grid-column: 1 / span 2;
+    }
+
+    .item2 {
+      grid-column: 3 / span 1;
+    }
+
+    .item3 {
+      grid-column: 1 / span 1;
+    }
+
+    .item4 {
+      grid-column: 2 / span 2;
+    }
+
+    .hover-text {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      width: 100%;
+      padding: 10px;
+      text-align: center;
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      transform: translateY(20px);
+      font-weight: bold;
+    }
+
+    .item:hover .hover-text {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .qna-reservasi-container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 40px;
+      padding: 40px 60px;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .qna-section,
+    .reservasi-section {
+      flex: 1 1 500px;
+    }
+
+    .qnajudul {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .qna-section {
+      flex: 1 1 60%;
+      min-width: 300px;
+    }
+
+    .reservasi-section {
+      flex: 1 1 35%;
+      min-width: 280px;
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      margin-top: 40px;
+    }
+
+    .reservasi-box ol {
+      padding-left: 20px;
+      font-size: 15px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+
+    .reservasi-box li {
+      margin-bottom: 10px;
+    }

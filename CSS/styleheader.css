@@ -1,0 +1,134 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f7f7f7;
+  padding-top: 100px;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  width: 120px;
+}
+
+.group3 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 20px;
+}
+
+.group3 a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.group3 a:hover {
+  border-bottom: 2px solid #007bff;
+}
+
+.group2 {
+  display: flex;
+  align-items: center;
+}
+
+.txtbtn1, .txtbtn2 {
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.txtbtn1 {
+  color: #007bff;
+}
+
+.txtbtn1:hover {
+  text-decoration: underline;
+}
+
+.txtbtn2 {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.txtbtn2:hover {
+  background-color: #0056b3;
+}
+
+.txt5 {
+  margin: 0 10px;
+  font-size: 18px;
+  color: #999;
+}
+
+.profile-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .profile-card {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 45px;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+            padding: 15px;
+            z-index: 1000;
+            border-radius: 8px;
+        }
+
+        .profile-card p {
+            margin: 5px 0;
+            color: #333;
+        }
+
+        .logout-btn {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        .logout-btn:hover {
+            background-color: #c0392b;
+        }
